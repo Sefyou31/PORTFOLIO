@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef Nemri – Développeur Web</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">yn_dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#veille">Veille</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Étudiant BTS SIO · IRIS School Toulouse</div>
+    <h1>Youssef<br><span class="hero-title-muted">Nemri</span></h1>
+    <p class="hero-subtitle">
+      Développeur web passionné, en route vers un <span>Bachelor</span> puis un <span>Master</span> en informatique.
+    </p>
+
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="dot dot-r"></div>
+        <div class="dot dot-y"></div>
+        <div class="dot dot-g"></div>
+      </div>
+      <div class="term-line"><span class="term-prompt">~$</span> <span class="term-cmd">whoami</span></div>
+      <div class="term-line"><span class="term-out">→</span> <span class="term-hi">Youssef Nemri</span> <span class="term-out">// Étudiant BTS SIO Option A</span></div>
+      <div class="term-line" style="margin-top:0.5rem"><span class="term-prompt">~$</span> <span class="term-cmd">cat stack.txt</span></div>
+      <div class="term-line"><span class="term-out">[ HTML5, CSS3, JavaScript, PHP, SQL, Git ]</span></div>
+      <div class="term-line" style="margin-top:0.5rem"><span class="term-prompt">~$</span> <span class="term-cmd">cat mission.txt</span></div>
+      <div class="term-line"><span class="term-hi">Créer des solutions web utiles, apprendre chaque jour.</span><span class="cursor"></span></div>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7z"/></svg>
+        Voir mes projets
+      </a>
+      <a href="#contact" class="btn-ghost">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M4 4l8 8 8-8"/></svg>
+        Me contacter
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-tag">01 · À propos</div>
+  <h2><span class="section-line">Qui suis-je ?</span></h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Je suis <strong>Youssef Nemri</strong>, étudiant en première année de <strong>BTS SIO (Services Informatiques aux Organisations)</strong> à IRIS School à Toulouse.</p>
+      <p>Passionné par le développement web, je construis des applications from scratch avec HTML5, CSS3 et JavaScript.</p>
+      <p>Mon objectif est clair : obtenir un <strong>Bachelor</strong>, voire un <strong>Master en informatique</strong>, pour devenir développeur full-stack confirmé.</p>
+    </div>
+    <div class="about-infos">
+      <a href="mailto:yousnem31@gmail.com" class="info-card">
+        <div class="info-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M4 4l8 8 8-8"/></svg>
+        </div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value">yousnem31@gmail.com</div>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/feed/" target="_blank" class="info-card">
+        <div class="info-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M6 10v7M6 7v.01M10 17v-4a2 2 0 014 0v4M10 10v7"/></svg>
+        </div>
+        <div>
+          <div class="info-label">LinkedIn</div>
+          <div class="info-value">Youssef Nemri</div>
+        </div>
+      </a>
+      <a href="https://github.com/Sefyou31" target="_blank" class="info-card">
+        <div class="info-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        </div>
+        <div>
+          <div class="info-label">GitHub</div>
+          <div class="info-value">Sefyou31</div>
+        </div>
+      </a>
+      <a href="https://www.canva.com/design/DAHFmNnxcS8/ilJHG5aJYLj0cTwQpu5JYw/edit" target="_blank" class="info-card">
+        <div class="info-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6M5 20h14a2 2 0 002-2V6l-5-4H5a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        </div>
+        <div>
+          <div class="info-label">Portfolio Canva</div>
+          <div class="info-value">Voir le portfolio Canva →</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-tag">02 · Projets</div>
+  <h2><span class="section-line">Mes réalisations</span></h2>
+  <div class="projects-grid">
+
+    <!-- FOOTCONNECT - featured -->
+    <a href="https://github.com/Sefyou31/FOOTCONNECT" target="_blank" class="project-card featured">
+      <div class="project-header">
+        <div class="project-icon">⚽</div>
+        <div class="project-badge">Projet phare</div>
+      </div>
+      <div class="project-name">FootConnect — Projet Sphère</div>
+      <p class="project-desc">Réseau social dédié au football, développé en binôme avec Adem dans le cadre du BTS SIO. Permet aux passionnés de football de se connecter, partager des actualités et interagir autour du beau jeu. Stack vanilla : HTML5, CSS3, JavaScript + REST API.</p>
+      <div class="project-tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">REST API</span>
+        <span class="tag">Git</span>
+        <span class="tag">BTS SIO</span>
+      </div>
+      <div class="project-link">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        Voir sur GitHub
+      </div>
+    </a>
+
+    <!-- POMODORO -->
+    <a href="https://github.com/Sefyou31/Pomodoro-Timer-Youssef" target="_blank" class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🍅</div>
+        <div class="project-badge badge-cyan">Cours</div>
+      </div>
+      <div class="project-name">Pomodoro Timer</div>
+      <p class="project-desc">Timer de productivité basé sur la méthode Pomodoro. Interface minimaliste pour gérer les sessions de travail et les pauses.</p>
+      <div class="project-tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+      </div>
+      <div class="project-link">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        Voir sur GitHub
+      </div>
+    </a>
+
+    <!-- NETFLIX -->
+    <a href="https://github.com/Sefyou31/Netflix_final" target="_blank" class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🎬</div>
+        <div class="project-badge badge-cyan">Cours</div>
+      </div>
+      <div class="project-name">Netflix Clone</div>
+      <p class="project-desc">Reproduction de l'interface Netflix en HTML/CSS. Exercice de maîtrise du layout, des grilles CSS et de la fidélité UI.</p>
+      <div class="project-tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">UI Design</span>
+      </div>
+      <div class="project-link">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        Voir sur GitHub
+      </div>
+    </a>
+
+    <!-- CTF -->
+    <a href="https://github.com/Sefyou31/CTF" target="_blank" class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🔐</div>
+        <div class="project-badge badge-cyan">Cours</div>
+      </div>
+      <div class="project-name">CTF — Capture The Flag</div>
+      <p class="project-desc">Exercices de cybersécurité de type Capture The Flag. Initiation aux failles web, à la cryptographie et aux bases de la sécurité informatique.</p>
+      <div class="project-tags">
+        <span class="tag">Cybersécurité</span>
+        <span class="tag">CTF</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Cryptographie</span>
+      </div>
+      <div class="project-link">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        Voir sur GitHub
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-tag">03 · Compétences</div>
+  <h2><span class="section-line">Stack technique</span></h2>
+  <div class="skills-grid">
+
+    <div class="skill-category">
+      <div class="skill-cat-title">Frontend</div>
+      <div class="skill-item">
+        <span class="skill-name">HTML5</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">CSS3</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">JavaScript</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:75%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">UI Design</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:65%"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-title">Backend & BDD</div>
+      <div class="skill-item">
+        <span class="skill-name">PHP</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:60%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">SQL / MySQL</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:65%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">REST API</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:70%"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-title">Outils & méthodes</div>
+      <div class="skill-item">
+        <span class="skill-name">Git / GitHub</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">VS Code</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">Linux (bases)</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:55%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">Cybersécurité (CTF)</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:45%"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-title">Soft skills</div>
+      <div class="skill-item">
+        <span class="skill-name">Travail en équipe</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">Curiosité technique</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:95%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-name">Gestion de projet</span>
+        <div class="skill-bar-wrap"><div class="skill-bar" style="width:70%"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- VEILLE -->
+<section id="veille">
+  <div class="section-tag">04 · Veille informatique</div>
+  <h2><span class="section-line">L'IA dans le développement web</span></h2>
+
+  <div class="veille-problem">
+    <div class="label">Problématique</div>
+    <p>Dans quelle mesure l'intelligence artificielle permet-elle aux entreprises du développement web d'accélérer leur évolution ?</p>
+  </div>
+
+  <div class="veille-grid">
+    <div class="veille-card">
+      <h3><span class="dot-accent"></span>Accélérer le développement</h3>
+      <p>Les outils d'assistance à la programmation (Copilot, ChatGPT, etc.) permettent d'écrire du code plus rapidement, de corriger les erreurs et d'automatiser les tâches répétitives. Résultat : réduction des délais de production et productivité accrue.</p>
+    </div>
+    <div class="veille-card">
+      <h3><span class="dot-accent"></span>Qualité & performance</h3>
+      <p>Des outils IA analysent automatiquement la vitesse de chargement, le SEO et la sécurité des applications web. Les équipes peuvent optimiser leurs projets de façon plus ciblée et proposer des sites plus performants.</p>
+    </div>
+    <div class="veille-card">
+      <h3><span class="dot-accent"></span>Expérience utilisateur</h3>
+      <p>En analysant le comportement des internautes, l'IA adapte les contenus et interfaces aux besoins individuels. Cette personnalisation représente un avantage compétitif majeur pour les entreprises du web.</p>
+    </div>
+    <div class="veille-card">
+      <h3><span class="dot-accent"></span>Limites & vigilance</h3>
+      <p>L'efficacité de l'IA dépend de la qualité des données. Elle peut produire des résultats inexacts. L'intervention humaine reste essentielle : l'IA est un outil d'assistance, pas un remplacement du développeur.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:2rem">
+    <div class="skill-cat-title" style="font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:600;color:var(--blue);letter-spacing:0.04em;text-transform:uppercase;padding-bottom:0.75rem;border-bottom:1px solid var(--border);margin-bottom:1rem">Mes recommandations</div>
+    <ul class="reco-list">
+      <li>Améliorer la productivité sans négliger la qualité — toujours vérifier les sorties de l'IA</li>
+      <li>Favoriser l'innovation : l'IA aide à créer des sites plus modernes et personnalisés</li>
+      <li>Adapter l'organisation du travail pour intégrer les outils IA dans les équipes</li>
+      <li>Renforcer l'esprit critique — analyser les propositions de l'IA, pas les accepter aveuglément</li>
+      <li>Anticiper l'évolution des métiers du web : les compétences attendues changent</li>
+    </ul>
+  </div>
+
+  <div style="margin-top:2.5rem">
+    <div class="skill-cat-title" style="font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:600;color:var(--blue);letter-spacing:0.04em;text-transform:uppercase;padding-bottom:0.75rem;border-bottom:1px solid var(--border);margin-bottom:1rem">Sources consultées</div>
+    <div style="display:flex;flex-direction:column;gap:0.75rem;">
+      <a href="https://www.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/un-assistant-ia-pour-faciliter-lexport-des-pme-en-pays-de-la-loire" target="_blank" style="display:flex;align-items:center;gap:0.75rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:0.875rem 1.1rem;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(0,150,214,0.4)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)'">
+        <div style="width:32px;height:32px;border-radius:6px;background:rgba(0,150,214,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="15" height="15" fill="none" stroke="var(--blue)" stroke-width="2" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </div>
+        <div>
+          <div style="font-size:0.8rem;font-weight:500;color:var(--text)">Pays de la Loire — Un assistant IA pour faciliter l'export des PME</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:2px;font-family:'JetBrains Mono',monospace">paysdelaloire.fr</div>
+        </div>
+      </a>
+      <a href="https://www.skills4all.com/les-tendances-en-developpement-web-limpact-de-lia-et-du-web3-en-2025/" target="_blank" style="display:flex;align-items:center;gap:0.75rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:0.875rem 1.1rem;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(0,150,214,0.4)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)'">
+        <div style="width:32px;height:32px;border-radius:6px;background:rgba(0,150,214,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="15" height="15" fill="none" stroke="var(--blue)" stroke-width="2" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </div>
+        <div>
+          <div style="font-size:0.8rem;font-weight:500;color:var(--text)">Skills4All — Les tendances en développement web : l'impact de l'IA et du Web3 en 2025</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:2px;font-family:'JetBrains Mono',monospace">skills4all.com</div>
+        </div>
+      </a>
+      <a href="https://www.datasolution.fr/ia-developpement-web/" target="_blank" style="display:flex;align-items:center;gap:0.75rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:0.875rem 1.1rem;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='rgba(0,150,214,0.4)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)'">
+        <div style="width:32px;height:32px;border-radius:6px;background:rgba(0,150,214,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <svg width="15" height="15" fill="none" stroke="var(--blue)" stroke-width="2" viewBox="0 0 24 24"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </div>
+        <div>
+          <div style="font-size:0.8rem;font-weight:500;color:var(--text)">DataSolution — IA et développement web</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:2px;font-family:'JetBrains Mono',monospace">datasolution.fr</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-tag">05 · Contact</div>
+  <h2><span class="section-line">Travaillons ensemble</span></h2>
+  <div class="contact-inner">
+    <div class="contact-text">
+      <p>Je suis ouvert aux opportunités de stage, d'alternance ou de collaboration sur des projets web. N'hésite pas à me contacter !</p>
+      <div class="contact-links">
+        <a href="mailto:yousnem31@gmail.com" class="btn-primary" style="width:fit-content">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M4 4l8 8 8-8"/></svg>
+          yousnem31@gmail.com
+        </a>
+        <a href="https://github.com/Sefyou31" target="_blank" class="btn-ghost" style="width:fit-content">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 012.5-.35c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/></svg>
+          GitHub — Sefyou31
+        </a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" class="btn-ghost" style="width:fit-content">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M6 10v7M6 7v.01M10 17v-4a2 2 0 014 0v4M10 10v7"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:2rem;display:flex;flex-direction:column;gap:1rem;">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--muted)">// Localisation</div>
+      <div style="font-size:1.5rem;font-family:'Space Grotesk',sans-serif;font-weight:600">📍 Toulouse, France</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--muted);margin-top:0.5rem">// Formation</div>
+      <div style="font-size:0.9rem;color:var(--text)">BTS SIO – IRIS School<br><span style="color:var(--muted);font-size:0.825rem">Option A · Promo 2024-2026</span></div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--muted);margin-top:0.5rem">// Objectif</div>
+      <div style="font-size:0.9rem;color:var(--blue);font-weight:500">Bachelor → Master en informatique</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Fait avec ❤️ par <span>Youssef Nemri</span> · BTS SIO IRIS School · 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
